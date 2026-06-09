@@ -6,6 +6,8 @@ Each script appends a dated row on every run, building a **time series** you can
 
 > **Stay up to date:** This code runs inside your own Apps Script project — updates are **not applied automatically**. Subscribe to [release notifications](https://github.com/samber/oss-kpi/releases) on GitHub (**Watch → Custom → Releases**) to be notified when a new version is available, then copy the updated files into your project manually.
 
+<img width="3808" height="1280" alt="image" src="https://github.com/user-attachments/assets/415014af-539b-44c8-b530-7541c0ff88cc" />
+
 ## 📊 Collected KPIs
 
 | Category              | Metrics                                                                                                        | Cadence              |
